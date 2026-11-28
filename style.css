@@ -1,3 +1,9 @@
 body {
-  background-color: #f4f7fb;
+  max-width: 680px;
+  margin: 60px auto;
+  padding: 0 24px;
+  font-family: sans-serif;
+  line-height: 1.7;
+  color: #253047;
 }
+h1 { color: #285ca8; }
